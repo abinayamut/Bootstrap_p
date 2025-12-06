@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Task 1</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .card.custom-card-width {
+      width: 18rem;
+    }
+    .section-title {
+      text-transform: uppercase;
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<nav class="navbar navbar-expand-sm navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="">
+      <img src="bimages/logo1.png" alt="Logo" height="40">
+    </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar" title="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <!-- Left Side Menu -->
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="bootstraphome.html">
+            <img src="bimages/c1.webp" alt="" height="40"> Home
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="bootstrapabout.html">
+            <img src="bimages/c2.png" alt="" height="40"> AboutUs
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="bootstraplogin.html">
+            <img src="bimages/c3.png" alt="" height="40"> Login
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="bootstrapreg.html">
+            <img src="bimages/b1.png" alt="" height="40"> Register
+          </a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="bootstrapproduct.html">
+            <img src="bimages/b2.png" alt="" height="40"> Products
+          </a>
+        </li>
+      </ul>
+
+      <!-- Right Side Contact Button -->
+      <div class="d-flex ms-auto">
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+          <img src="images/b3.jpeg" alt=""> Contact
+        </button>
+      </div>
+
+      <!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <h4> Contact Us </h4>
+        <h4>Via email: abinayamuthu111@gmail.com</h4>
+        <h4>via phone: 123-456-7890</h4>
+        <form>
+        <div class="mb-3 mt-3">
+              <label>Email</label>
+              <input type="email" class="form-control" placeholder="Enter Email"/>
+        </div>
+        <div class="mb-3">
+        <label>Password</label>
+              <input type="password" class="form-control" placeholder="Enter Password"/>
+        </div>
+        <div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </div>
+    </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+</nav>
+    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="bimages/Myntra-Upcoming-Sales.webp" class="d-block w-100" alt="..." height="500" weight="1000">
+    </div>
+    <div class="carousel-item">
+      <img src="bimages/upcoming-sale--1-.jpg" class="d-block w-100" alt="..." height="500" weight="1000">
+    </div>
+    <div class="carousel-item">
+      <img src="bimages/Myntra-Upcoming-Sales_-1.jpg" class="d-block w-100" alt="..." height="500" weight="1000">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<center><h2 class="section-title">Women's Gowns</h2></center>
+
+<div class="container-fluid">
+ <div class="row">
+  <div class="col-md-3">
+<div class="card custom-card-width">
+  <img src="bimages/fashion6.jpg" class="card-img-top" alt="..." height="400"  width="300">
+  <div class="card-body">
+    <h5 class="card-title">Hen Gown</h5>
+    <p class="card-text">Worn for parties and special occasions, gives an elegant look.</p>
+    <a href="#" class="btn btn-primary">Buy</a>
+    <a href="bimages/fashion6.jpg" class="btn btn-secondary">View</a>
+  </div>
+</div>
+    </div>
+    <div class="col-md-3">
+<div class="card custom-card-width">
+  <img src="bimages/fashion10.jpg" class="card-img-top" alt="..." height="400"  width="300">
+  <div class="card-body">
+    <h5 class="card-title">Hen Gown</h5>
+    <p class="card-text">Worn for parties and special occasions, gives an elegant look.</p>
+    <a href="#" class="btn btn-primary">Buy</a>
+    <a href="bimages/fashion10.jpg" class="btn btn-secondary">View</a>
+  </div>
+</div>
+    </div>
+    <div class="col-md-3">
+<div class="card custom-card-width">
+  <img src="bimages/fashion4.jpg" class="card-img-top" alt="..."height="400"  width="300">
+  <div class="card-body">
+    <h5 class="card-title">Anarkali Gown</h5>
+    <p class="card-text">Traditional Indian style with heavy flare, great for weddings and festivals.</p>
+    <a href="#" class="btn btn-primary">Buy</a>
+    <a href="bimages/fashion4.jpg" class="btn btn-secondary">View</a>
+  </div>
+</div>
+    </div>
+    <div class="col-md-3">
+<div class="card custom-card-width">
+  <img src="bimages/fashion5.jpg" class="card-img-top" alt="..."height="400"  width="300">
+  <div class="card-body">
+    <h5 class="card-title">Cape Gown</h5>
+    <p class="card-text">Comes with an attached cape, giving a modern and stylish look.</p>
+    <a href="#" class="btn btn-primary">Buy</a>
+    <a href="bimages/fashion5.jpg" class="btn btn-secondary">View</a>
+  </div>
+</div>
+    </div>
+ </div>
+</div>
+
+
+  </body>
+</html>

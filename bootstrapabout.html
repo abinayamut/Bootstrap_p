@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Task 1</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .card.custom-card-width {
+      width: 18rem;
+    }
+    .section-title {
+      text-transform: uppercase;
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<nav class="navbar navbar-expand-sm navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="">
+      <img src="bimages/logo1.png" alt="Logo" height="40">
+    </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar" title="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <!-- Left Side Menu -->
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="bootstraphome.html">
+            <img src="bimages/c1.webp" alt="" height="40"> Home
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="bootstrapabout.html">
+            <img src="bimages/c2.png" alt="" height="40"> AboutUs
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="bootstraplogin.html">
+            <img src="bimages/c3.png" alt="" height="40"> Login
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="bootstrapreg.html">
+            <img src="bimages/b1.png" alt="" height="40"> Register
+          </a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="bootstrapproduct.html">
+            <img src="bimages/b2.png" alt="" height="40"> Products
+          </a>
+        </li>
+      </ul>
+
+      <!-- Right Side Contact Button -->
+      <div class="d-flex ms-auto">
+        <button type="button" class="btn btn-info" data-bs-toggle="modal" data-bs-target="#exampleModal">
+          <img src="images/b3.jpeg" alt=""> Contact
+        </button>
+      </div>
+
+      <!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+        <div class="mb-3 mt-3">
+              <label>Email</label>
+              <input type="email" class="form-control" placeholder="Enter Email"/>
+        </div>
+        <div class="mb-3">
+        <label>Password</label>
+              <input type="password" class="form-control" placeholder="Enter Password"/>
+        </div>
+        <div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </div>
+    </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+</nav>
+<center><h2>About Us</h2></center>
+ <B> Welcome to our website! We are dedicated to providing the best products and services to our customers. Our team is passionate about quality, innovation, and customer satisfaction. Whether you are shopping for the latest trends or seeking reliable support, we are here to help you every step of the way. </B> 
+ <br>
+ <br>
+<center>
+ <p> Our mission is to make your experience enjoyable and memorable. Thank you for choosing us! </p>
+</center>
+
+</body>
+</html>
